@@ -16,7 +16,7 @@
 ---
 
 ## 🚀 Featured Projects
-- 🔭 **InAmigos Foundation Web Development Internship(<Link to your project repo>)**: Briefly describe the project in 1-2 sentences. *(Tech Stack: HTML, CSS, JS)*
+- 🔭 **InAmigos Foundation Web Development Internship(https://github.com/guptaekanshi16-eng/InAmigos-Webpage)**: Basic Web page for InAmigos Foundation *(Tech Stack: HTML, CSS, JS)*
 
 
 ---
